@@ -1,4 +1,4 @@
-const CACHE_NAME = 'name-match-v4-bridge225-storycard-viral1';
+const CACHE_NAME = 'name-match-v5-bridge225-storycard-viral1';
 const ASSETS = [
   '/name-match/',
   '/name-match/index.html',
